@@ -1,0 +1,338 @@
+{
+  "states": [
+    {
+      "name": "Gujarat",
+      "discoms": [
+        {
+          "name": "PGVCL (Paschim Gujarat Vij Co. Ltd.)",
+          "approvalDays": "5-15",
+          "rate": 6.5,
+          "notes": "Highly efficient net-metering approval, typically among the fastest in India.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "UGVCL (Uttar Gujarat Vij Co. Ltd.)",
+          "approvalDays": "7-15",
+          "rate": 6.5,
+          "notes": "Prompt processing and streamlined online tracking.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "DGVCL (Dakshin Gujarat Vij Co. Ltd.)",
+          "approvalDays": "5-12",
+          "rate": 6.5,
+          "notes": "Fast verification and strong infrastructure.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "MGVCL (Madhya Gujarat Vij Co. Ltd.)",
+          "approvalDays": "7-18",
+          "rate": 6.5,
+          "notes": "Excellent support with easy-to-use digital portal.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "Torrent Power",
+          "approvalDays": "5-10",
+          "rate": 7.2,
+          "notes": "Private utility with extremely rapid net-metering setup.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        }
+      ]
+    },
+    {
+      "name": "Maharashtra",
+      "discoms": [
+        {
+          "name": "MSEDCL (Mahadiscom)",
+          "approvalDays": "7-30",
+          "rate": 7.5,
+          "notes": "Largest utility in Maharashtra. Fully digital application process, approval time varies by zone.",
+          "congestionTier": "high",
+          "netMeteringCapExists": true,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "Adani Electricity Mumbai",
+          "approvalDays": "7-15",
+          "rate": 8.0,
+          "notes": "Very smooth verification with streamlined testing timelines.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "Tata Power Mumbai",
+          "approvalDays": "5-15",
+          "rate": 7.8,
+          "notes": "Highly responsive customer care and rapid integration.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "BEST Undertaking",
+          "approvalDays": "10-25",
+          "rate": 8.2,
+          "notes": "Serves Mumbai city; requires offline physical site verification.",
+          "congestionTier": "medium",
+          "netMeteringCapExists": true,
+          "lastReviewedDate": "2026-07"
+        }
+      ]
+    },
+    {
+      "name": "Karnataka",
+      "discoms": [
+        {
+          "name": "BESCOM (Bangalore Electricity Supply)",
+          "approvalDays": "10-25",
+          "rate": 7.0,
+          "notes": "Reasonably active approvals, online single-window system is active.",
+          "congestionTier": "medium",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "MESCOM (Mangalore Electricity Supply)",
+          "approvalDays": "12-30",
+          "rate": 6.8,
+          "notes": "Moderate processing times; check technical feasibility beforehand.",
+          "congestionTier": "medium",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "CESC Mysore",
+          "approvalDays": "15-30",
+          "rate": 6.8,
+          "notes": "Requires physical signature on solar agreement forms.",
+          "congestionTier": "medium",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "GESCOM (Gulbarga Electricity Supply)",
+          "approvalDays": "15-35",
+          "rate": 6.5,
+          "notes": "Rural zones may experience mild physical inspection delays.",
+          "congestionTier": "high",
+          "netMeteringCapExists": true,
+          "lastReviewedDate": "2026-07"
+        }
+      ]
+    },
+    {
+      "name": "Rajasthan",
+      "discoms": [
+        {
+          "name": "JVVNL (Jaipur Vidyut Vitran Nigam)",
+          "approvalDays": "15-35",
+          "rate": 7.2,
+          "notes": "State capital hub. Strong solar potential, but requires coordination for final meter replacement.",
+          "congestionTier": "medium",
+          "netMeteringCapExists": true,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "AVVNL (Ajmer Vidyut Vitran Nigam)",
+          "approvalDays": "15-40",
+          "rate": 7.0,
+          "notes": "Standard procedures with periodic inspector visits required.",
+          "congestionTier": "high",
+          "netMeteringCapExists": true,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "JDVVNL (Jodhpur Vidyut Vitran Nigam)",
+          "approvalDays": "12-30",
+          "rate": 7.0,
+          "notes": "Jodhpur hub has very high solar density and active solar divisions.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        }
+      ]
+    },
+    {
+      "name": "Delhi",
+      "discoms": [
+        {
+          "name": "BSES Rajdhani Power Limited",
+          "approvalDays": "7-20",
+          "rate": 8.5,
+          "notes": "Fully automated workflow, fast physical inspection.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "BSES Yamuna Power Limited",
+          "approvalDays": "7-20",
+          "rate": 8.5,
+          "notes": "High congestion zones can take up to 20 days for installation checks.",
+          "congestionTier": "high",
+          "netMeteringCapExists": true,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "Tata Power-DDL",
+          "approvalDays": "5-15",
+          "rate": 8.2,
+          "notes": "Benchmark customer service, very fast meter commissioning.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        }
+      ]
+    },
+    {
+      "name": "Tamil Nadu",
+      "discoms": [
+        {
+          "name": "TANGEDCO (Tamil Nadu Generation & Distribution)",
+          "approvalDays": "15-40",
+          "rate": 7.5,
+          "notes": "Mandates strict safety tests for solar invertors before net-meter connection.",
+          "congestionTier": "high",
+          "netMeteringCapExists": true,
+          "lastReviewedDate": "2026-07"
+        }
+      ]
+    },
+    {
+      "name": "Uttar Pradesh",
+      "discoms": [
+        {
+          "name": "PVVNL (Paschimanchal Vidyut Vitran)",
+          "approvalDays": "12-30",
+          "rate": 7.0,
+          "notes": "Covers Noida/Ghaziabad; processes applications online via single-window portal.",
+          "congestionTier": "medium",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "MVVNL (Madhyanchal Vidyut Vitran)",
+          "approvalDays": "15-45",
+          "rate": 6.8,
+          "notes": "Lucknow division. May require follow-up with local junior engineer for meter installation.",
+          "congestionTier": "high",
+          "netMeteringCapExists": true,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "PuVVNL (Purvanchal Vidyut Vitran)",
+          "approvalDays": "20-45",
+          "rate": 6.5,
+          "notes": "Eastern UP. High solar interest, but process depends heavily on sub-division workload.",
+          "congestionTier": "high",
+          "netMeteringCapExists": true,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "DVVNL (Dakshinanchal Vidyut Vitran)",
+          "approvalDays": "15-35",
+          "rate": 6.8,
+          "notes": "Agra zone. Standard administrative process.",
+          "congestionTier": "medium",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        }
+      ]
+    },
+    {
+      "name": "West Bengal",
+      "discoms": [
+        {
+          "name": "WBSEDCL",
+          "approvalDays": "15-35",
+          "rate": 7.2,
+          "notes": "Standard state utility; technical feasibility checks are rigorous.",
+          "congestionTier": "medium",
+          "netMeteringCapExists": true,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "CESC Kolkata",
+          "approvalDays": "7-20",
+          "rate": 8.0,
+          "notes": "Efficient private utility; quick processing for residential net meters.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        }
+      ]
+    },
+    {
+      "name": "Kerala",
+      "discoms": [
+        {
+          "name": "KSEB (Kerala State Electricity Board)",
+          "approvalDays": "7-21",
+          "rate": 6.9,
+          "notes": "Very supportive Soura program, transparent process.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        }
+      ]
+    },
+    {
+      "name": "Telangana",
+      "discoms": [
+        {
+          "name": "TSSPDCL (Southern Power Distribution)",
+          "approvalDays": "10-25",
+          "rate": 7.2,
+          "notes": "Hyderabad tech-corridor has high density of solar installations, fast-tracked online approvals.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "TSNPDCL (Northern Power Distribution)",
+          "approvalDays": "15-30",
+          "rate": 7.0,
+          "notes": "Standard procedures; standard site-plan submission required.",
+          "congestionTier": "medium",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        }
+      ]
+    },
+    {
+      "name": "Andhra Pradesh",
+      "discoms": [
+        {
+          "name": "APEPDCL (Eastern Power)",
+          "approvalDays": "10-25",
+          "rate": 7.1,
+          "notes": "Visakhapatnam division. Generally fast net metering setup.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        },
+        {
+          "name": "APSPDCL (Southern Power)",
+          "approvalDays": "12-28",
+          "rate": 7.0,
+          "notes": "Tirupati/Vijayawada division. Smooth processing.",
+          "congestionTier": "low",
+          "netMeteringCapExists": false,
+          "lastReviewedDate": "2026-07"
+        }
+      ]
+    }
+  ]
+}

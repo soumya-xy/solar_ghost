@@ -1,0 +1,6 @@
+{
+  "name": "SolarGhost",
+  "description": "Rooftop Solar Ghost Capacity Finder and PM Surya Ghar pre-feasibility calculator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
